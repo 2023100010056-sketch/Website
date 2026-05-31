@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Skill Academy</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        scroll-behavior:smooth;
+        font-family: Arial, sans-serif;
+    }
+
+    body{
+        line-height:1.6;
+    }
+
+    /* Navbar */
+    header{
+        background:#2c3e50;
+        color:white;
+        padding:15px 0;
+        position:sticky;
+        top:0;
+        z-index:1000;
+    }
+
+    nav{
+        width:90%;
+        margin:auto;
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+    }
+
+    .logo{
+        font-size:28px;
+        font-weight:bold;
+    }
+
+    nav ul{
+        list-style:none;
+        display:flex;
+    }
+
+    nav ul li{
+        margin-left:20px;
+    }
+
+    nav ul li a{
+        color:white;
+        text-decoration:none;
+        font-weight:bold;
+    }
+
+    nav ul li a:hover{
+        color:#f1c40f;
+    }
+
+    /* Hero Section */
+    .hero{
+        height:90vh;
+        background:url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1200')
+        center/cover no-repeat;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        text-align:center;
+        color:white;
+    }
+
+    .hero-content{
+        background:rgba(0,0,0,0.6);
+        padding:30px;
+        border-radius:10px;
+    }
+
+    .hero h1{
+        font-size:50px;
+        margin-bottom:15px;
+    }
+
+    .hero p{
+        font-size:22px;
+        margin-bottom:20px;
+    }
+
+    .btn{
+        background:#f39c12;
+        color:white;
+        padding:12px 25px;
+        text-decoration:none;
+        border-radius:5px;
+        font-size:18px;
+    }
+
+    .btn:hover{
+        background:#d35400;
+    }
+
+    /* Courses Section */
+    #courses{
+        padding:60px 20px;
+        text-align:center;
+    }
+
+    #courses h2{
+        margin-bottom:40px;
+        font-size:36px;
+        color:#2c3e50;
+    }
+
+    .course-container{
+        display:flex;
+        justify-content:center;
+        gap:25px;
+        flex-wrap:wrap;
+    }
+
+    .course{
+        width:300px;
+        background:#f4f4f4;
+        padding:20px;
+        border-radius:10px;
+        box-shadow:0 2px 8px rgba(0,0,0,0.2);
+    }
+
+    .course h3{
+        color:#2980b9;
+        margin-bottom:10px;
+    }
+
+    .course p{
+        margin:8px 0;
+    }
+
+    /* Footer */
+    footer{
+        background:#2c3e50;
+        color:white;
+        text-align:center;
+        padding:20px;
+        margin-top:40px;
+    }
+
+    footer a{
+        color:#f1c40f;
+        text-decoration:none;
+        margin:0 10px;
+    }
+</style>
+</head>
+<body>
+
+<!-- Header/Navbar -->
+<header>
+    <nav>
+        <div class="logo">Skill Academy</div>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#footer">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Learn Skills for a Better Future</h1>
+        <p>Empowering Students Through Quality Training</p>
+        <a href="#courses" class="btn">Enroll Now</a>
+    </div>
+</section>
+
+<!-- Courses Section -->
+<section id="courses">
+    <h2>Our Courses</h2>
+
+    <div class="course-container">
+
+        <div class="course">
+            <h3>Beginner Course</h3>
+            <p><strong>Duration:</strong> 2 Months</p>
+            <p><strong>Fee:</strong> $100</p>
+            <p>Learn the fundamentals and build a strong foundation.</p>
+        </div>
+
+        <div class="course">
+            <h3>Intermediate Course</h3>
+            <p><strong>Duration:</strong> 4 Months</p>
+            <p><strong>Fee:</strong> $200</p>
+            <p>Enhance your knowledge with practical projects.</p>
+        </div>
+
+        <div class="course">
+            <h3>Advanced Course</h3>
+            <p><strong>Duration:</strong> 6 Months</p>
+            <p><strong>Fee:</strong> $350</p>
+            <p>Master advanced concepts and industry-level skills.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Footer -->
+<footer id="footer">
+    <p>&copy; 2026 Skill Academy. All Rights Reserved.</p>
+
+    <p>
+        Quick Links:
+        <a href="#home">Home</a> |
+        <a href="#courses">Courses</a> |
+        <a href="#footer">Contact</a>
+    </p>
+</footer>
+
+</body>
+</html>
